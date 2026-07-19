@@ -1,0 +1,6 @@
+{
+  "brands": ["DJI", "Autel Robotics", "Parrot", "Yuneec"],
+  "categories": ["Multirotor", "Fixed-wing", "Single-rotor"],
+  "purposes": ["Snimanje", "Poljoprivreda", "Inspekcija", "Zabava"],
+  "sensors": ["4K Camera", "LiDAR Sensor", "Night Vision Camera", "Thermal Camera"]
+}
